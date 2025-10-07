@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TechHub — Laurik Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">TechHub</div>
+      <ul class="nav-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero / Intro -->
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <h1>TechHub Company</h1>
+      <p class="lead">
+        TechNova is a tech company that creates smart apps and software to help businesses
+        work faster and more efficiently.
+      </p>
+      <h2>More about us</h2>
+      <p class="hero-text">
+        At TechNova, we are passionate about using technology to make life easier and more connected.
+        Our team develops innovative software, mobile apps, and IoT solutions designed to help businesses grow
+        and improve productivity. We believe in creativity, quality, and continuous improvement, working closely
+        with clients to deliver reliable and modern digital solutions that fit their needs.
+      </p>
+      <a class="btn" href="#projects">See my work</a>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <p class="muted">A few things I’ve built recently.</p>
+
+      <div class="grid">
+        <!-- Project 1 -->
+        <article class="card">
+          <img src="project1.png" alt="Ticketing System screenshot" />
+          <h3>Ticketing System</h3>
+          <p>Python + Bootstrap + jQuery. CRUD tickets, search, CSV export, roles.</p>
+          <div class="actions">
+            <a class="btn-outline" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn-outline" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+          <img src="project2.png" alt="Time Attendance app screenshot" />
+          <h3>Time Attendance</h3>
+          <p>Tkinter + MySQL. Check-in/out, reports, export to Excel, simple UI.</p>
+          <div class="actions">
+            <a class="btn-outline" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn-outline" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+          <img src="project3.png" alt="Portfolio template screenshot" />
+          <h3>Portfolio Template</h3>
+          <p>HTML + CSS. Fast, responsive layout with grid and cards.</p>
+          <div class="actions">
+            <a class="btn-outline" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn-outline" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2>Skills & Tools</h2>
+      <ul class="tags">
+        <li>HTML5</li>
+        <li>CSS3 (Flexbox & Grid)</li>
+        <li>JavaScript</li>
+        <li>C#</li>
+        <li>Bootstrap</li>
+        <li>Tkinter</li>
+        <li>MySQL</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="muted">
+        I focus on building practical, reliable software—small apps that solve real problems.
+        I enjoy learning in public, writing clean code, and turning ideas into shipped features.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact</h2>
+      <form action="#" method="post" class="contact-form">
+        <div class="form-row">
+          <label for="name">Emri</label>
+          <input id="name" name="name" type="text" placeholder="Emri" required />
+        </div>
+        <div class="form-row">
+          <label for="surname">Mbiemri</label>
+          <input id="surname" name="surname" type="text" placeholder="Mbiemri" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Mesazhi</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TechNova. All rights reserved. Designed and developed by TechNova Team.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
